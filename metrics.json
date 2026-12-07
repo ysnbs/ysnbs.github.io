@@ -2,6 +2,9 @@
   "hit_rate": 1.0,
   "mean_top_score": 0.6859833973425405,
   "n_questions": 27,
-  "evaluated_at": "2026-12-07T20:22:11.102424+00:00",
-  "commit": "f964785fdfa4090f20a9c2278822df4509823df2"
+  "faithfulness": 1.0,
+  "faithfulness_score_mean": 4.962962962962963,
+  "p95_latency_ms": 8718.117593999978,
+  "evaluated_at": "2026-12-07T20:34:02.049647+00:00",
+  "commit": "2a8f6eb786220deda543ecf5c19d4d69d15cc213"
 }
