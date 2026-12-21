@@ -4,8 +4,8 @@
   "n_questions": 31,
   "faithfulness": 1.0,
   "faithfulness_score_mean": 5.0,
-  "p95_latency_ms": 10328.339159000023,
-  "faithfulness_evaluated_at": "2026-12-12T19:00:57.712851+00:00",
-  "evaluated_at": "2026-12-20T10:25:47.385574+00:00",
-  "commit": "6dd23eb9e2480bc2bc9e043aaefba1f31846c13f"
+  "p95_latency_ms": 10438.702930999967,
+  "faithfulness_evaluated_at": "2026-12-21T12:14:50.665568+00:00",
+  "evaluated_at": "2026-12-21T12:14:52.694099+00:00",
+  "commit": "d26b01de78d1ef5626d02eab2c878e3deb417b22"
 }
