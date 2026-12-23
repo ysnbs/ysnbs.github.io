@@ -6,6 +6,6 @@
   "faithfulness_score_mean": 4.870967741935484,
   "p95_latency_ms": 10412.013107999996,
   "faithfulness_evaluated_at": "2026-12-22T12:01:22.589055+00:00",
-  "evaluated_at": "2026-12-23T11:03:05.921805+00:00",
-  "commit": "a2dbf42ba6b2fbe79f45b5bb8734e0465aae0dbd"
+  "evaluated_at": "2026-12-23T11:47:55.275478+00:00",
+  "commit": "c7898e786afc59867b61b40106aa494588a9d38f"
 }
