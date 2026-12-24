@@ -2,10 +2,10 @@
   "hit_rate": 1.0,
   "mean_top_score": 0.7022736510809731,
   "n_questions": 34,
-  "faithfulness": 0.967741935483871,
-  "faithfulness_score_mean": 4.870967741935484,
-  "p95_latency_ms": 10412.013107999996,
-  "faithfulness_evaluated_at": "2026-12-22T12:01:22.589055+00:00",
-  "evaluated_at": "2026-12-23T11:47:55.275478+00:00",
-  "commit": "c7898e786afc59867b61b40106aa494588a9d38f"
+  "faithfulness": 0.9411764705882353,
+  "faithfulness_score_mean": 4.852941176470588,
+  "p95_latency_ms": 13372.191773999986,
+  "faithfulness_evaluated_at": "2026-12-24T11:54:03.962828+00:00",
+  "evaluated_at": "2026-12-24T11:54:06.058831+00:00",
+  "commit": "54b6c417b3df00106472ba68794948aa6d585540"
 }
