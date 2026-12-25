@@ -3,9 +3,9 @@
   "mean_top_score": 0.7022736510809731,
   "n_questions": 34,
   "faithfulness": 0.9411764705882353,
-  "faithfulness_score_mean": 4.852941176470588,
-  "p95_latency_ms": 13372.191773999986,
-  "faithfulness_evaluated_at": "2026-12-24T11:54:03.962828+00:00",
-  "evaluated_at": "2026-12-24T11:54:06.058831+00:00",
-  "commit": "54b6c417b3df00106472ba68794948aa6d585540"
+  "faithfulness_score_mean": 4.882352941176471,
+  "p95_latency_ms": 11419.009046000014,
+  "faithfulness_evaluated_at": "2026-12-25T11:48:10.249272+00:00",
+  "evaluated_at": "2026-12-25T11:48:13.188677+00:00",
+  "commit": "2a269ea472140456258700811257127943ea7dc6"
 }
